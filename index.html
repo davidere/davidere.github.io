@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>drep · giochi semplici e curati</title>
+<meta name="description" content="drep crea giochi semplici e curati: partite brevi, grafica pulita, nessuna registrazione e rispetto per la privacy.">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+@font-face{font-family:N;font-weight:800;src:url(nunito.woff2) format("woff2")}
+:root{--ink:#12161f;--gold:#ffdc95;--soft:#c9cfdb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 20%,#1d2433 0,var(--ink) 70%) fixed;color:var(--soft);
+ font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;align-items:center;padding:48px 20px 32px;gap:40px}
+header{text-align:center;display:grid;justify-items:center;gap:10px}
+header img{width:132px;height:132px;border-radius:30px}
+h1{font:800 3rem N,system-ui,sans-serif;color:var(--gold);margin:0;letter-spacing:-.02em}
+header p{margin:0;max-width:30em}
+h2{font:800 1.1rem N,system-ui,sans-serif;color:var(--gold);margin:0 0 14px;letter-spacing:.04em;text-transform:uppercase;text-align:center}
+.game{display:flex;gap:18px;align-items:center;max-width:560px;background:#ffffff0d;border:1px solid #ffdc9533;border-radius:22px;padding:18px}
+.game img{width:96px;height:96px;border-radius:22px;flex:none}
+.game h3{margin:0 0 4px;color:#fff;font:800 1.25rem N,system-ui,sans-serif}
+.game p{margin:0 0 10px}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+a{color:var(--ink);background:var(--gold);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:700;font-size:.92rem}
+a.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+footer{margin-top:auto;font-size:.85rem;opacity:.7;text-align:center}
+footer a{background:none;color:var(--soft);padding:0;text-decoration:underline;font-weight:400}
+@media(max-width:480px){.game{flex-direction:column;text-align:center}.links{justify-content:center}}
+</style>
+</head>
+<body>
+<header>
+ <img src="drep.png" alt="">
+ <h1>drep</h1>
+ <p>Giochi semplici e curati: partite brevi, grafica pulita, nessuna registrazione e rispetto per la tua privacy.</p>
+ <p lang="en">Simple, carefully crafted games: short sessions, clean design, no sign-ups and real respect for your privacy.</p>
+</header>
+<main>
+ <h2>Giochi · Games</h2>
+ <section class="game">
+  <img src="itrecarte.png" alt="Icona di iTreCarte">
+  <div>
+   <h3>iTreCarte</h3>
+   <p>Il gioco delle tre carte: segui il Re di fiori. <span lang="en">The three-card game: follow the King of clubs.</span></p>
+   <div class="links">
+    <a href="https://sites.google.com/view/itrecarte-privacy/italiano">Privacy</a>
+    <a class="ghost" href="https://sites.google.com/view/itrecarte-privacy/english" lang="en">Privacy (EN)</a>
+   </div>
+  </div>
+ </section>
+</main>
+<footer>
+ <p><a href="mailto:davide.reppucci@gmail.com">davide.reppucci@gmail.com</a> · © 2026 drep</p>
+</footer>
+</body>
+</html>
